@@ -1,0 +1,4 @@
+Python|What is 2+2?|4|5|6|1
+Python|What is used to print in Python?|print|input|int|1
+Maths|What is 5*5?|20|25|30|2
+Maths|What is 10+10?|10|20|30|2
